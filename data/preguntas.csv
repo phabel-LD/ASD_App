@@ -1,93 +1,93 @@
 id,test_id,orden,texto,dominio,direccion,escala_origen,opcion_a,opcion_b,opcion_c,opcion_d,opcion_e,notas
-1,1,1,Prefiero realizar actividades por mi cuenta en lugar de con otros.,Social,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-2,1,2,Me siento incómodo/a en situaciones sociales.,Social,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-3,1,3,A menudo no sé cómo actuar en situaciones sociales.,Social,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-4,1,4,"Me siento nervioso/a en situaciones sociales, incluso con personas conocidas.",Social,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-5,1,5,A menudo me siento agotado/a después de interactuar socialmente.,Social,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-6,1,6,Conocer gente nueva me hace preocuparme por la impresión que he causado.,Social,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-7,1,7,Se siente más cómodo estando solo que en grupo.,Social,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-8,1,8,Conecta fácilmente con gente nueva.,Social,inversa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-9,1,9,Me resulta fácil entablar conversación con un desconocido.,Social,inversa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-10,1,10,Las interacciones sociales me estimulan y busco conocer gente nueva.,Social,inversa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-11,1,11,Me resulta difícil entender las expresiones faciales de otras personas.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-12,1,12,Me cuesta entender las bromas o el sarcasmo.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-13,1,13,Me cuesta entender las intenciones o emociones de otras personas.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-14,1,14,Tengo dificultades para entender el lenguaje corporal de otros.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-15,1,15,Me resulta difícil interpretar las normas sociales no dichas.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-16,1,16,Me cuesta entender cómo se sienten los demás mientras hablamos.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-17,1,17,Me cuesta entender frases hechas como 'estar en la luna'.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-18,1,18,Tomo las cosas demasiado literalmente.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-19,1,19,Encuentro difícil iniciar o mantener una conversación.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-20,1,20,"Al hablar por teléfono, no sé cuándo me toca hablar.",Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-21,1,21,La gente se queja de que hablo sin parar del mismo tema.,Comunicacion,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-22,1,22,Me siento abrumado/a en entornos con mucho ruido o luz.,Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-23,1,23,Suelo notar y me molestan sonidos pequeños que otros ignoran.,Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-24,1,24,Los ruidos agudos pueden ser dolorosos para mis oídos.,Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-25,1,25,"Si hay muchos olores, ruidos o luces, me siento ansioso.",Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-26,1,26,Algunas texturas me resultan muy desagradables al tacto.,Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-27,1,27,Soy muy sensible a cómo se siente mi ropa al tocarla.,Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-28,1,28,"Siempre noto la textura de la comida, más que su sabor.",Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-29,1,29,A veces no siento dolor cuando debería (ej. quemaduras).,Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-30,1,30,"Hago movimientos repetitivos con las manos (aleteo, etc.).",Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-31,1,31,Me calma mecerme o girar cuando estoy estresado.,Sensorial,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-32,1,32,Prefiero seguir rutinas y me siento incómodo si cambian.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-33,1,33,"Planifico mis actividades con antelación, evito la espontaneidad.",Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-34,1,34,Me altero mucho cuando cambian mi forma de hacer las cosas.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-35,1,35,Me gusta que las cosas sean iguales día tras día.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-36,1,36,"Necesito seguir rutas conocidas, si no, me confundo.",Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-37,1,37,Me siento más cómodo con una rutina diaria estructurada.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-38,1,38,Organizo mi día con listas u horarios.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-39,1,39,Un plan claro me hace sentir seguro.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-40,1,40,Me fijo en detalles que otros pasan por alto.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-41,1,41,Me centro en los detalles más que en la idea general.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-42,1,42,Me obsesiono con pequeños fragmentos de información.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-43,1,43,"Soy muy observador, noto pequeños cambios en el entorno.",Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-44,1,44,Prefiero dedicarme a temas específicos y profundizar en ellos.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-45,1,45,"Mis intereses son selectivos, pocas cosas me intrigan.",Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-46,1,46,Puedo pasar horas profundizando en temas que me interesan.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-47,1,47,"Hago listas de cosas que me interesan, sin utilidad práctica.",Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-48,1,48,Me involucro tanto en algo que olvido otras actividades.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-49,1,49,"Los números me fascinan, aunque no sea matemático.",Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-50,1,50,Puedo detectar patrones fácilmente.,Intereses,directa,01-abr,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
-51,1,51,Disfruto participar en juegos o actividades de imaginación y juego simbólico.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Juego imaginativo
-52,1,52,"Cuando leo una historia, me cuesta entender qué están pensando o qué intentan hacer los personajes.",Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Teoría de la mente
-53,1,53,"Con solo mirar a una persona, puedo intuir cómo se siente o qué está pensando.",Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Lectura emocional
-54,1,54,Me resulta difícil imaginar cómo sería estar en el lugar de otra persona.,Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Empatía cognitiva
-55,1,55,"Por lo general, entiendo cuándo una respuesta o comentario puede resultar descortés para los demás.",Comunicacion,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Pragmática social
-56,1,56,"En situaciones sociales, aunque al principio me sienta incómodo/a, logro adaptarme con el tiempo.",Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Adaptación social
-57,1,57,Mi círculo de amistades cercanas es reducido.,Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Red social
-58,1,58,Prefiero hacer actividades en compañía de otras personas que hacerlas solo/a.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Preferencia social
-59,1,59,A veces no entiendo por qué mis amigos o familiares se molestan o aburren con algo que hice.,Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comprensión social
-60,1,60,Me siento fuera de lugar en reuniones grandes o eventos sociales.,Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Ansiedad social
-61,1,61,Disfruto las conversaciones informales con amigos y familiares.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comunicación informal
-62,1,62,Los eventos sociales como bodas o fiestas me generan incomodidad o los evito.,Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Eventos sociales
-63,1,63,Comprendo bien lo que mis amigos y familiares esperan de mí en distintas situaciones.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comprensión de expectativas
-64,1,64,Disfruto conocer personas de distintos contextos culturales o sociales.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Apertura social
-65,1,65,"Cuando me aburro, prefiero actividades solitarias como explorar temas de mi interés.",Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Actividades de ocio
-66,1,66,Me gusta ser el centro de atención en un grupo.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Búsqueda de atención
-67,1,67,"Ante situaciones inesperadas o nuevas, me cuesta mantener la calma.",Sensorial,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Regulación ante lo inesperado
-68,1,68,"En reuniones sociales, puedo seguir varias conversaciones simultáneas sin dificultad.",Comunicacion,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Multitarea conversacional
-69,1,69,Iniciar una conversación con alguien que no conozco me resulta natural.,Comunicacion,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Inicio de conversaciones
-70,1,70,Las conversaciones triviales o el chismorreo me parecen una pérdida de tiempo.,Comunicacion,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comunicación informal
-71,1,71,Tiendo a hablar sin dar oportunidad a que los demás expresen su opinión.,Comunicacion,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Monólogo conversacional
-72,1,72,Puedo captar lo que alguien realmente quiere decir aunque no lo exprese directamente.,Comunicacion,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Lenguaje implícito
-73,1,73,Soy capaz de manejar situaciones complicadas con diplomacia y evitar conflictos.,Comunicacion,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Resolución de conflictos
-74,1,74,"Me siento más cómodo/a haciendo las cosas siempre de la misma manera, incluso si existe una alternativa mejor.",Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Rigidez comportamental
-75,1,75,Tengo buena capacidad para visualizar mentalmente situaciones o escenas que imagino.,Intereses,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Imaginación visual
-76,1,76,"Cuando me concentro en algo, pierdo de vista otras tareas que debería atender.",Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Hiperfoco
-77,1,77,Me cuesta trabajo imaginar cómo lucen físicamente los personajes de los libros que leo.,Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Visualización imaginativa
-78,1,78,Me siento más apegado/a a las personas que a los objetos o cosas materiales.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Apego interpersonal
-79,1,79,Los cambios en mi rutina diaria me generan malestar o irritación.,Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Adherencia a rutinas
-80,1,80,"Me disgusto cuando no puedo llevar a cabo algo que quiero hacer, aunque haya razones válidas para ello.",Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Flexibilidad ante frustración
-81,1,81,Pasar de una actividad a otra de forma repentina me genera incomodidad o estrés.,Sensorial,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Transiciones entre actividades
-82,1,82,Me pongo ansioso/a o nervioso/a frente a situaciones nuevas o inesperadas.,Sensorial,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Ansiedad ante lo imprevisto
-83,1,83,Puedo realizar varias tareas a la vez sin mayor dificultad.,Intereses,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Multitarea
-84,1,84,"En mis momentos de ocio, prefiero los espacios tranquilos y con pocas personas.",Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Preferencia de entorno
-85,1,85,"Para pasar el tiempo libre, prefiero actividades estructuradas como leer o investigar un tema.",Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Actividades de ocio estructuradas
-86,1,86,Prefiero las interacciones en línea o a distancia sobre el contacto social en persona.,Social,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Modalidad de interacción social
-87,1,87,Mi estado de ánimo habitual es estable y equilibrado.,Sensorial,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Regulación emocional general
-88,1,88,Una sola palabra que me describe bien sería: enfocado/a o detallista.,Intereses,directa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Autopercepción
-89,1,89,Me resulta fácil cambiar de perspectiva y ver las cosas desde el punto de vista de otra persona.,Social,inversa,01-abr,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Flexibilidad cognitiva social
+1,1,1,Prefiero realizar actividades por mi cuenta en lugar de con otros.,Social,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+2,1,2,Me siento incómodo/a en situaciones sociales.,Social,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+3,1,3,A menudo no sé cómo actuar en situaciones sociales.,Social,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+4,1,4,"Me siento nervioso/a en situaciones sociales, incluso con personas conocidas.",Social,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+5,1,5,A menudo me siento agotado/a después de interactuar socialmente.,Social,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+6,1,6,Conocer gente nueva me hace preocuparme por la impresión que he causado.,Social,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+7,1,7,Se siente más cómodo estando solo que en grupo.,Social,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+8,1,8,Conecta fácilmente con gente nueva.,Social,inversa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+9,1,9,Me resulta fácil entablar conversación con un desconocido.,Social,inversa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+10,1,10,Las interacciones sociales me estimulan y busco conocer gente nueva.,Social,inversa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+11,1,11,Me resulta difícil entender las expresiones faciales de otras personas.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+12,1,12,Me cuesta entender las bromas o el sarcasmo.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+13,1,13,Me cuesta entender las intenciones o emociones de otras personas.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+14,1,14,Tengo dificultades para entender el lenguaje corporal de otros.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+15,1,15,Me resulta difícil interpretar las normas sociales no dichas.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+16,1,16,Me cuesta entender cómo se sienten los demás mientras hablamos.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+17,1,17,Me cuesta entender frases hechas como 'estar en la luna'.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+18,1,18,Tomo las cosas demasiado literalmente.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+19,1,19,Encuentro difícil iniciar o mantener una conversación.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+20,1,20,"Al hablar por teléfono, no sé cuándo me toca hablar.",Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+21,1,21,La gente se queja de que hablo sin parar del mismo tema.,Comunicacion,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+22,1,22,Me siento abrumado/a en entornos con mucho ruido o luz.,Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+23,1,23,Suelo notar y me molestan sonidos pequeños que otros ignoran.,Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+24,1,24,Los ruidos agudos pueden ser dolorosos para mis oídos.,Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+25,1,25,"Si hay muchos olores, ruidos o luces, me siento ansioso.",Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+26,1,26,Algunas texturas me resultan muy desagradables al tacto.,Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+27,1,27,Soy muy sensible a cómo se siente mi ropa al tocarla.,Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+28,1,28,"Siempre noto la textura de la comida, más que su sabor.",Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+29,1,29,A veces no siento dolor cuando debería (ej. quemaduras).,Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+30,1,30,"Hago movimientos repetitivos con las manos (aleteo, etc.).",Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+31,1,31,Me calma mecerme o girar cuando estoy estresado.,Sensorial,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+32,1,32,Prefiero seguir rutinas y me siento incómodo si cambian.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+33,1,33,"Planifico mis actividades con antelación, evito la espontaneidad.",Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+34,1,34,Me altero mucho cuando cambian mi forma de hacer las cosas.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+35,1,35,Me gusta que las cosas sean iguales día tras día.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+36,1,36,"Necesito seguir rutas conocidas, si no, me confundo.",Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+37,1,37,Me siento más cómodo con una rutina diaria estructurada.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+38,1,38,Organizo mi día con listas u horarios.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+39,1,39,Un plan claro me hace sentir seguro.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+40,1,40,Me fijo en detalles que otros pasan por alto.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+41,1,41,Me centro en los detalles más que en la idea general.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+42,1,42,Me obsesiono con pequeños fragmentos de información.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+43,1,43,"Soy muy observador, noto pequeños cambios en el entorno.",Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+44,1,44,Prefiero dedicarme a temas específicos y profundizar en ellos.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+45,1,45,"Mis intereses son selectivos, pocas cosas me intrigan.",Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+46,1,46,Puedo pasar horas profundizando en temas que me interesan.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+47,1,47,"Hago listas de cosas que me interesan, sin utilidad práctica.",Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+48,1,48,Me involucro tanto en algo que olvido otras actividades.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+49,1,49,"Los números me fascinan, aunque no sea matemático.",Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+50,1,50,Puedo detectar patrones fácilmente.,Intereses,directa,1-4,Muy en desacuerdo,En desacuerdo,De acuerdo,Muy de acuerdo,,
+51,1,51,Disfruto participar en juegos o actividades de imaginación y juego simbólico.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Juego imaginativo
+52,1,52,"Cuando leo una historia, me cuesta entender qué están pensando o qué intentan hacer los personajes.",Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Teoría de la mente
+53,1,53,"Con solo mirar a una persona, puedo intuir cómo se siente o qué está pensando.",Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Lectura emocional
+54,1,54,Me resulta difícil imaginar cómo sería estar en el lugar de otra persona.,Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Empatía cognitiva
+55,1,55,"Por lo general, entiendo cuándo una respuesta o comentario puede resultar descortés para los demás.",Comunicacion,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Pragmática social
+56,1,56,"En situaciones sociales, aunque al principio me sienta incómodo/a, logro adaptarme con el tiempo.",Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Adaptación social
+57,1,57,Mi círculo de amistades cercanas es reducido.,Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Red social
+58,1,58,Prefiero hacer actividades en compañía de otras personas que hacerlas solo/a.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Preferencia social
+59,1,59,A veces no entiendo por qué mis amigos o familiares se molestan o aburren con algo que hice.,Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comprensión social
+60,1,60,Me siento fuera de lugar en reuniones grandes o eventos sociales.,Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Ansiedad social
+61,1,61,Disfruto las conversaciones informales con amigos y familiares.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comunicación informal
+62,1,62,Los eventos sociales como bodas o fiestas me generan incomodidad o los evito.,Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Eventos sociales
+63,1,63,Comprendo bien lo que mis amigos y familiares esperan de mí en distintas situaciones.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comprensión de expectativas
+64,1,64,Disfruto conocer personas de distintos contextos culturales o sociales.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Apertura social
+65,1,65,"Cuando me aburro, prefiero actividades solitarias como explorar temas de mi interés.",Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Actividades de ocio
+66,1,66,Me gusta ser el centro de atención en un grupo.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Búsqueda de atención
+67,1,67,"Ante situaciones inesperadas o nuevas, me cuesta mantener la calma.",Sensorial,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Regulación ante lo inesperado
+68,1,68,"En reuniones sociales, puedo seguir varias conversaciones simultáneas sin dificultad.",Comunicacion,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Multitarea conversacional
+69,1,69,Iniciar una conversación con alguien que no conozco me resulta natural.,Comunicacion,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Inicio de conversaciones
+70,1,70,Las conversaciones triviales o el chismorreo me parecen una pérdida de tiempo.,Comunicacion,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Comunicación informal
+71,1,71,Tiendo a hablar sin dar oportunidad a que los demás expresen su opinión.,Comunicacion,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Monólogo conversacional
+72,1,72,Puedo captar lo que alguien realmente quiere decir aunque no lo exprese directamente.,Comunicacion,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Lenguaje implícito
+73,1,73,Soy capaz de manejar situaciones complicadas con diplomacia y evitar conflictos.,Comunicacion,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Resolución de conflictos
+74,1,74,"Me siento más cómodo/a haciendo las cosas siempre de la misma manera, incluso si existe una alternativa mejor.",Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Rigidez comportamental
+75,1,75,Tengo buena capacidad para visualizar mentalmente situaciones o escenas que imagino.,Intereses,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Imaginación visual
+76,1,76,"Cuando me concentro en algo, pierdo de vista otras tareas que debería atender.",Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Hiperfoco
+77,1,77,Me cuesta trabajo imaginar cómo lucen físicamente los personajes de los libros que leo.,Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Visualización imaginativa
+78,1,78,Me siento más apegado/a a las personas que a los objetos o cosas materiales.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Apego interpersonal
+79,1,79,Los cambios en mi rutina diaria me generan malestar o irritación.,Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Adherencia a rutinas
+80,1,80,"Me disgusto cuando no puedo llevar a cabo algo que quiero hacer, aunque haya razones válidas para ello.",Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Flexibilidad ante frustración
+81,1,81,Pasar de una actividad a otra de forma repentina me genera incomodidad o estrés.,Sensorial,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Transiciones entre actividades
+82,1,82,Me pongo ansioso/a o nervioso/a frente a situaciones nuevas o inesperadas.,Sensorial,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Ansiedad ante lo imprevisto
+83,1,83,Puedo realizar varias tareas a la vez sin mayor dificultad.,Intereses,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Multitarea
+84,1,84,"En mis momentos de ocio, prefiero los espacios tranquilos y con pocas personas.",Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Preferencia de entorno
+85,1,85,"Para pasar el tiempo libre, prefiero actividades estructuradas como leer o investigar un tema.",Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Actividades de ocio estructuradas
+86,1,86,Prefiero las interacciones en línea o a distancia sobre el contacto social en persona.,Social,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Modalidad de interacción social
+87,1,87,Mi estado de ánimo habitual es estable y equilibrado.,Sensorial,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Regulación emocional general
+88,1,88,Una sola palabra que me describe bien sería: enfocado/a o detallista.,Intereses,directa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Autopercepción
+89,1,89,Me resulta fácil cambiar de perspectiva y ver las cosas desde el punto de vista de otra persona.,Social,inversa,1-4,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,Flexibilidad cognitiva social
 90,3,90,Soy una persona comprensiva.,Social,inversa,0-3,Nunca,Cierto antes de los 16 años,Cierto ahora,Cierto ahora y cuando era más joven,,
 91,3,91,A menudo uso palabras y frases de películas y televisión en conversaciones.,Comunicacion,directa,0-3,Nunca,Cierto antes de los 16 años,Cierto ahora,Cierto ahora y cuando era más joven,,
 92,3,92,A menudo me sorprendo cuando otros me dicen que he sido grosero.,Comunicacion,directa,0-3,Nunca,Cierto antes de los 16 años,Cierto ahora,Cierto ahora y cuando era más joven,,
@@ -168,13 +168,13 @@ id,test_id,orden,texto,dominio,direccion,escala_origen,opcion_a,opcion_b,opcion_
 167,3,167,La gente me dice que doy demasiados detalles.,Comunicacion,directa,0-3,Nunca,Cierto antes de los 16 años,Cierto ahora,Cierto ahora y cuando era más joven,,
 168,3,168,A menudo me dicen que hago preguntas vergonzosas.,Comunicacion,directa,0-3,Nunca,Cierto antes de los 16 años,Cierto ahora,Cierto ahora y cuando era más joven,,
 169,3,169,Tiendo a señalar los errores de otras personas.,Comunicacion,directa,0-3,Nunca,Cierto antes de los 16 años,Cierto ahora,Cierto ahora y cuando era más joven,,
-170,4,1,Con frecuencia noto sonidos diminutos que otros no perciben.,Sensorial,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 1
-171,4,2,Por lo general me concentro mas en el panorama general que en los detalles menores.,Intereses,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 2
-172,4,3,Me resulta facil hacer mas de una cosa a la vez.,Intereses,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 3
-173,4,4,"Si hay una interrupcion, puedo retomar lo que estaba haciendo sin dificultad.",Intereses,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 4
-174,4,5,Me resulta sencillo leer entre lineas cuando alguien me habla.,Comunicacion,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 5
-175,4,6,Se cuando alguien que me escucha se esta aburriendo.,Comunicacion,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 6
-176,4,7,"Cuando leo una historia, me cuesta entender las intenciones de los personajes.",Social,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 7
-177,4,8,"Me gusta coleccionar informacion sobre categorias de cosas (ej. tipos de autos, pajaros, plantas).",Intereses,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 8
-178,4,9,Me resulta facil deducir lo que alguien piensa o siente solo con mirarlo.,Social,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 9
-179,4,10,Me resulta dificil interpretar las intenciones de las personas.,Social,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 10
+170,4,1,Con frecuencia noto sonidos diminutos que otros no perciben.,Sensorial,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 1
+171,4,2,Por lo general me concentro mas en el panorama general que en los detalles menores.,Intereses,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 2
+172,4,3,Me resulta facil hacer mas de una cosa a la vez.,Intereses,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 3
+173,4,4,"Si hay una interrupcion, puedo retomar lo que estaba haciendo sin dificultad.",Intereses,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 4
+174,4,5,Me resulta sencillo leer entre lineas cuando alguien me habla.,Comunicacion,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 5
+175,4,6,Se cuando alguien que me escucha se esta aburriendo.,Comunicacion,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 6
+176,4,7,"Cuando leo una historia, me cuesta entender las intenciones de los personajes.",Social,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 7
+177,4,8,"Me gusta coleccionar informacion sobre categorias de cosas (ej. tipos de autos, pajaros, plantas).",Intereses,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 8
+178,4,9,Me resulta facil deducir lo que alguien piensa o siente solo con mirarlo.,Social,directa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 9
+179,4,10,Me resulta dificil interpretar las intenciones de las personas.,Social,inversa,0-3,Totalmente de acuerdo,Algo de acuerdo,Algo en desacuerdo,Totalmente en desacuerdo,,AQ-10 item 10
